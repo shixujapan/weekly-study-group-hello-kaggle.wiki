@@ -1,17 +1,17 @@
-* [[Front End]]
+* Front End
   * [[framework(react/vue)]]
   * [[js]]
-* [[Back End]]
+* Back End
   * [[framework(Django/Flask)]]
   * [[Java/Scala]]
   * [[Python]]
-* [[AI Competition]]
+* AI Competition
   * [[Kaggle]]
-* [[Public Cloud]]
+* Public Cloud
   * [[AWS]]
   * [[GCP]]
   * [[AZURE]]
-* [[DevOps/MLOps]]
+* DevOps/MLOps
   * [[CI/CD]]
   * [[Airflow]]
 * Saas
